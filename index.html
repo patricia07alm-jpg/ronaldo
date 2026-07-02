@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seleção das Quinas | Portugal FIFA Team Official Fan Site</title>
+  <meta name="description" content="Explore the ultimate fan experience for the Portugal FIFA national team. View squad stats, upcoming matches, history, trophies, and test your knowledge in the Trivia Zone.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container nav-container">
+      <a href="#" class="logo-wrapper" id="navLogoLink">
+        <img src="logo.jpg" alt="Portugal FPF Logo" class="logo-img" onerror="this.src='https://images.unsplash.com/photo-1518098268026-4e43a1a009de?auto=format&fit=crop&w=150&q=80'">
+        <div>
+          <div class="logo-text">PORTUGAL</div>
+          <div class="logo-subtitle">FIFA National Team</div>
+        </div>
+      </a>
+      
+      <button class="mobile-menu-btn" aria-expanded="false" aria-label="Toggle Navigation Menu">☰</button>
+      
+      <ul class="nav-links">
+        <li><a href="#" id="linkHome">Home</a></li>
+        <li><a href="#squad" id="linkSquad">Squad</a></li>
+        <li><a href="#matches" id="linkMatches">Matches</a></li>
+        <li><a href="#history" id="linkHistory">History</a></li>
+        <li><a href="#fanzone" id="linkFanzone">Fan Zone</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-bg-glow"></div>
+    <div class="hero-content">
+      <div class="hero-subtitle">Veste A Bandeira</div>
+      <h1 class="hero-title">SELEÇÃO DAS <span class="text-gradient-flag">QUINAS</span></h1>
+      <p class="hero-description">
+        Experience the legacy, passion, and brilliance of Portugal's national football team. 
+        From the speed of our forwards to the resilience of our defense, follow the journey as the Seleção fights for ultimate football glory.
+      </p>
+      <div class="hero-buttons">
+        <a href="#squad" class="btn btn-primary" id="btnHeroSquad">Explore Squad</a>
+        <a href="#matches" class="btn btn-secondary" id="btnHeroMatches">Match Schedule</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SQUAD SECTION -->
+  <section class="section container" id="squad">
+    <div class="section-header">
+      <span class="section-tag">The Warriors</span>
+      <h2 class="section-title">National Squad</h2>
+    </div>
+    
+    <div class="squad-filters">
+      <button class="filter-btn active" data-filter="All" id="filterAll">All Players</button>
+      <button class="filter-btn" data-filter="Forward" id="filterForwards">Forwards</button>
+      <button class="filter-btn" data-filter="Midfielder" id="filterMidfielders">Midfielders</button>
+      <button class="filter-btn" data-filter="Defender" id="filterDefenders">Defenders</button>
+    </div>
+    
+    <div class="squad-grid">
+      <!-- Dynamic Javascript Generation -->
+    </div>
+  </section>
+
+  <!-- MATCHES SECTION -->
+  <section class="section" id="matches" style="background: rgba(255,255,255,0.01);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Road to Glory</span>
+        <h2 class="section-title">Fixtures & Results</h2>
+      </div>
+      
+      <div class="matches-tabs">
+        <button class="tab-btn active" data-tab="all" id="tabAllMatches">All Games</button>
+        <button class="tab-btn" data-tab="upcoming" id="tabUpcomingMatches">Upcoming</button>
+        <button class="tab-btn" data-tab="results" id="tabResultsMatches">Recent Results</button>
+      </div>
+      
+      <div class="matches-container">
+        
+        <!-- Match 1: Completed -->
+        <div class="match-card" data-status="completed">
+          <div class="match-team team-home">
+            <span class="team-name">Portugal</span>
+            <div class="team-flag">🇵🇹</div>
+          </div>
+          <div class="match-center">
+            <div class="match-score">2 - 1</div>
+            <div class="match-details">Euro Qualifiers</div>
+            <div class="match-details">June 28, 2026</div>
+            <span class="match-status-pill completed">Completed</span>
+          </div>
+          <div class="match-team team-away">
+            <div class="team-flag">🇫🇷</div>
+            <span class="team-name">France</span>
+          </div>
+        </div>
+        
+        <!-- Match 2: Upcoming -->
+        <div class="match-card" data-status="upcoming">
+          <div class="match-team team-home">
+            <span class="team-name">Portugal</span>
+            <div class="team-flag">🇵🇹</div>
+          </div>
+          <div class="match-center">
+            <div class="match-versus">VS</div>
+            <div class="match-details">FIFA World Cup QF</div>
+            <div class="match-details">July 4, 2026 • 19:00 UTC</div>
+            <span class="match-status-pill upcoming">Upcoming</span>
+          </div>
+          <div class="match-team team-away">
+            <div class="team-flag">🇪🇸</div>
+            <span class="team-name">Spain</span>
+          </div>
+        </div>
+        
+        <!-- Match 3: Completed -->
+        <div class="match-card" data-status="completed">
+          <div class="match-team team-home">
+            <span class="team-name">Portugal</span>
+            <div class="team-flag">🇵🇹</div>
+          </div>
+          <div class="match-center">
+            <div class="match-score">3 - 0</div>
+            <div class="match-details">FIFA World Cup Group Stage</div>
+            <div class="match-details">June 22, 2026</div>
+            <span class="match-status-pill completed">Completed</span>
+          </div>
+          <div class="match-team team-away">
+            <div class="team-flag">🇨🇿</div>
+            <span class="team-name">Czechia</span>
+          </div>
+        </div>
+
+        <!-- Match 4: Upcoming -->
+        <div class="match-card" data-status="upcoming">
+          <div class="match-team team-home">
+            <span class="team-name">Portugal / Spain</span>
+            <div class="team-flag">🇵🇹</div>
+          </div>
+          <div class="match-center">
+            <div class="match-versus">VS</div>
+            <div class="match-details">FIFA World Cup SF</div>
+            <div class="match-details">July 8, 2026 • 20:00 UTC</div>
+            <span class="match-status-pill upcoming">Upcoming</span>
+          </div>
+          <div class="match-team team-away">
+            <div class="team-flag">🇪🇺</div>
+            <span class="team-name">Winner QF 1</span>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- HISTORY & TROPHIES SECTION -->
+  <section class="section history-section" id="history">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Golden Era</span>
+        <h2 class="section-title">Trophy Cabinet</h2>
+      </div>
+      
+      <div class="trophy-grid">
+        
+        <div class="trophy-card">
+          <div class="trophy-icon">🏆</div>
+          <div class="trophy-year">2016</div>
+          <h3 class="trophy-title">UEFA Euro Champions</h3>
+          <p class="trophy-desc">
+            Portugal captured its first major European title in Paris. Despite Cristiano Ronaldo exiting early due to injury, a legendary long-range strike by Éder in extra time secured a 1-0 victory over France.
+          </p>
+        </div>
+        
+        <div class="trophy-card">
+          <div class="trophy-icon">🏆</div>
+          <div class="trophy-year">2019</div>
+          <h3 class="trophy-title">UEFA Nations League</h3>
+          <p class="trophy-desc">
+            Portugal claimed the inaugural UEFA Nations League championship on home turf. Displaying brilliant teamwork and defensive masterclass, the Seleção defeated the Netherlands 1-0 in the grand final in Porto.
+          </p>
+        </div>
+        
+      </div>
+      
+      <div class="section-header" style="margin-top: 4rem; margin-bottom: 3rem;">
+        <span class="section-tag">Milestones</span>
+        <h3 class="section-title">Timeline of Excellence</h3>
+      </div>
+      
+      <div class="timeline">
+        
+        <div class="timeline-item">
+          <div class="timeline-badge"></div>
+          <div class="timeline-year">1966</div>
+          <h4 class="timeline-title">The Debut Masterpiece</h4>
+          <p class="timeline-desc">Led by the legendary 'Black Panther' Eusébio, who scored 9 goals, Portugal shocked the world by finishing 3rd in their first-ever FIFA World Cup appearance in England.</p>
+        </div>
+        
+        <div class="timeline-item">
+          <div class="timeline-badge"></div>
+          <div class="timeline-year">2004</div>
+          <h4 class="timeline-title">Golden Generation Births</h4>
+          <p class="timeline-desc">Portugal hosts the UEFA Euro and reaches the final. While suffering a heartbreaking defeat to Greece, the tournament marks the emergence of young Cristiano Ronaldo on the world stage.</p>
+        </div>
+        
+        <div class="timeline-item">
+          <div class="timeline-badge"></div>
+          <div class="timeline-year">2016</div>
+          <h4 class="timeline-title">European Kings</h4>
+          <p class="timeline-desc">Against all odds and drawing three group games, Portugal reaches the Euro final in Paris and defeats France 1-0, engraving their name in football history forever.</p>
+        </div>
+        
+        <div class="timeline-item">
+          <div class="timeline-badge"></div>
+          <div class="timeline-year">2019</div>
+          <h4 class="timeline-title">Nations League Triumph</h4>
+          <p class="timeline-desc">A Gonçalo Guedes goal sealing the 1-0 win against Netherlands secures Portugal their second major trophy in three years, reinforcing their position as European powerhouses.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-badge"></div>
+          <div class="timeline-year">2026</div>
+          <h4 class="timeline-title">World Cup Quest</h4>
+          <p class="timeline-desc">With a world-class mix of veteran mastery and youthful energy, Portugal continues to challenge the elite in the FIFA World Cup.</p>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- FAN ZONE SECTION -->
+  <section class="section fanzone-section" id="fanzone">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Interactive Hub</span>
+        <h2 class="section-title">Fan Trivia Zone</h2>
+      </div>
+      
+      <div class="fanzone-card">
+        <h3>Are You a True Seleção Fan?</h3>
+        
+        <div class="quiz-intro">
+          <p style="margin-bottom: 2rem;">Test your knowledge about Portugal's history, legendary players, and iconic moments in our interactive quiz challenge.</p>
+          <button class="btn btn-primary" id="startQuizBtn">Start Quiz</button>
+        </div>
+        
+        <div class="quiz-container">
+          <div class="quiz-question"></div>
+          <div class="quiz-options">
+            <!-- Dynamic Buttons -->
+          </div>
+          <div class="quiz-feedback"></div>
+          <div class="quiz-progress"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 1rem;">
+            <img src="logo.jpg" alt="Portugal FPF Logo" class="logo-img" style="height: 40px; width: 40px;" onerror="this.src='https://images.unsplash.com/photo-1518098268026-4e43a1a009de?auto=format&fit=crop&w=150&q=80'">
+            <span style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 800;">PORTUGAL</span>
+          </div>
+          <p>Celebrating the history, present achievements, and future dreams of the Portugal FIFA National Football Team.</p>
+        </div>
+        
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#squad">Squad</a></li>
+            <li><a href="#matches">Matches & Stats</a></li>
+            <li><a href="#history">Trophies & History</a></li>
+            <li><a href="#fanzone">Fan Trivia Zone</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="footer-title">Follow the Seleção</h4>
+          <div class="social-links">
+            <a href="https://www.facebook.com/selecoesportugal" target="_blank" class="social-icon" aria-label="Facebook">📘</a>
+            <a href="https://twitter.com/selecaoportugal" target="_blank" class="social-icon" aria-label="Twitter">🐦</a>
+            <a href="https://www.instagram.com/selecaoportugal" target="_blank" class="social-icon" aria-label="Instagram">📸</a>
+            <a href="https://www.youtube.com/user/fpfutebol" target="_blank" class="social-icon" aria-label="YouTube">📺</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Portugal FIFA Fan Site. Developed with passion for Seleção das Quinas.</p>
+        <p>This is a tribute website. All rights belong to the Portuguese Football Federation (FPF).</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PLAYER DETAIL MODAL -->
+  <div class="modal" id="playerModal" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close modal">&times;</button>
+      <div class="modal-body">
+        <!-- Dynamic Content -->
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
